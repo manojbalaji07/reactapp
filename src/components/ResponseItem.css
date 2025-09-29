@@ -1,0 +1,16 @@
+.response-item {
+  background: #f1f5f9;
+  padding: 1rem;
+  border-radius: 0.375rem;
+  margin-bottom: 0.75rem;
+}
+
+.response-item strong {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.response-item small {
+  color: #64748b;
+  font-size: 0.8rem;
+}
